@@ -135,7 +135,7 @@ $('ds-bai').innerHTML = D.baiViet.map((b, i) => `<article><div class="khung">${h
 // ---------- Liên hệ ----------
 const L = D.lienHe, cho = 'Chờ bổ sung', web = u => /^https?:\/\//i.test(u) ? u : '';
 const zalo = so(L.zalo) ? `https://zalo.me/${so(L.zalo)}` : '', goi = so(L.dienThoai) ? `tel:${so(L.dienThoai)}` : '';
-const banDo = L.diaChi ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(L.diaChi)}` : '';
+const banDo = web(L.banDo || '') || (L.diaChi ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(L.diaChi)}` : '');
 const dong = ([t, v, u]) => v || D.banNhap ? `<dt>${t}</dt><dd>${v ? (u ? `<a href="${e(u)}">${e(v)}</a>` : e(v)) : cho}</dd>` : '';
 $('chan').innerHTML = [
   ['Liên hệ', [['Địa chỉ', L.diaChi, banDo], ['Giờ mở cửa', L.gioMoCua]]],
