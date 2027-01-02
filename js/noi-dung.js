@@ -14,7 +14,7 @@ window.NOI_DUNG = {
     dienThoai: "0979 013 273",   // ví dụ "0912 345 678"
     zalo: "",        // số Zalo, ví dụ "0912345678"
     facebook: "https://www.facebook.com/Hoangstudiobencat/",    // ví dụ "https://www.facebook.com/hoangwedding"
-    diaChi: "Số 59, đường D1, Mỹ Phước, Bến Cát, Bình Dương",      // ví dụ "Số 1 đường A, phường B, tỉnh/thành C"
+    diaChi: "Số 79, đường D1, Mỹ Phước, Bến Cát, Bình Dương",      // ví dụ "Số 1 đường A, phường B, tỉnh/thành C"
     gioMoCua: "",    // ví dụ "8:30 - 21:00, tất cả các ngày"
     email: "studiolenguyen17@gmail.com"
   },
