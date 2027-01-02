@@ -12,7 +12,7 @@ window.NOI_DUNG = {
 
   lienHe: {
     dienThoai: "0979 013 273",   // ví dụ "0912 345 678"
-    zalo: "",        // số Zalo, ví dụ "0912345678"
+    zalo: "0979 013 273",        // số Zalo, ví dụ "0912345678"
     facebook: "https://www.facebook.com/Hoangstudiobencat/",    // ví dụ "https://www.facebook.com/hoangwedding"
     diaChi: "Số 79, đường D1, Mỹ Phước, Bến Cát, Bình Dương",      // ví dụ "Số 1 đường A, phường B, tỉnh/thành C"
     banDo: "https://maps.app.goo.gl/Dmx9visKMfbXwhKy7", // link Google Maps của tiệm, để trống thì tự tìm theo địa chỉ
