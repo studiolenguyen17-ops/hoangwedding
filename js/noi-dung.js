@@ -16,7 +16,7 @@ window.NOI_DUNG = {
     facebook: "https://www.facebook.com/Hoangstudiobencat/",    // ví dụ "https://www.facebook.com/hoangwedding"
     diaChi: "Số 79, đường D1, Mỹ Phước, Bến Cát, Bình Dương",      // ví dụ "Số 1 đường A, phường B, tỉnh/thành C"
     banDo: "https://maps.app.goo.gl/Dmx9visKMfbXwhKy7", // link Google Maps của tiệm, để trống thì tự tìm theo địa chỉ
-    gioMoCua: "",    // ví dụ "8:30 - 21:00, tất cả các ngày"
+    gioMoCua: "Mở cửa cả ngày",    // ví dụ "8:30 - 21:00, tất cả các ngày"
     email: "studiolenguyen17@gmail.com"
   },
 
